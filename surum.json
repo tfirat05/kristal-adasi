@@ -1,11 +1,27 @@
 {
- "surum": "2.7",
+ "surum": "2.8",
  "not": [
-  "Bulutdelen Dağı: iple tırmanılan, yolu her gün değişen dağ",
-  "Buhar ejderhası: birlikte dolan ortak güç",
-  "Seslendirme",
-  "Kenarda adım adım görev kutusu"
+  "İnternetten oynarken gecikme çok azaldı. İkiniz de güncelleyin.",
+  "Yavaş internette oyun kendini ayarlıyor, görüntü birikip gecikmiyor.",
+  "Dağda kayanın içine düşme düzeltildi.",
+  "Dağda kamera artık kayanın içine girmiyor.",
+  "Dağdayken adadaki görevlerin işaretleri çıkmıyor."
  ],
  "tam": "",
- "yama": {}
+ "yama": {
+  "2.7": {
+   "mac": {
+    "u": "yama_2.8_mac.pck",
+    "boy": 523900,
+    "sha": "dbc49942f4117786dbdd1a059400cc2f30b4e5bfeea809878f627fc17f7fa2f1",
+    "imza": "nLKRud8IaJOL1wQHvCrPs+BXrk7ZhqzYl0k8V2dI2KLKd18yj7pjJTo84ZvbiFBxKnfxktnH8dfPlN1rsKgbkjUxWe0psHs1cq+GTzwvHvMvzduREeAuvgCSaokBxcV//RweS06rvZfBnAKn4sJj3AHc1ODx5z65uQS5GebbowahV1U1iEVhwzRaezi33FqLWDg1/q8oY0vx4c94+e4DN8lmGLxvLwp9l3tsvRNYxI0kWVdlhimFu+muZJ3g9iPZh0hXUmWWdFtsoxHMyRcxLjZ8Z//Uy666/dCyDkDcAuUc9iY1XYX+UHtXjHdb+pUtG4t7axP0QCpBupI7HHwWow=="
+   },
+   "win": {
+    "u": "yama_2.8_win.pck",
+    "boy": 523900,
+    "sha": "dbc49942f4117786dbdd1a059400cc2f30b4e5bfeea809878f627fc17f7fa2f1",
+    "imza": "RxszPExD61MHbsKxvIkeXCAIpkTp1J+ejNLLRGx9DdKW5J0USZEL1OuTnOJ3zJipFpY29PwCPZILQ1gJBitnqe91M1J+19+/aWB3bxFAxG2fmLWMzDYU2b+YevNTKaXcfeR0pwaHcPJBWjgiFKVQWRE+Z0qRAXfy0GDk81fqmHOcCv+O8ILeLwvjvVBkTcDWblMy7zE/AJaSAx1RPl4GzhRlGfGZB7VFAOljpyNsnjDqGHQ7JfVpNJlF3kOT2bOlPAa3x+i5gbP7QZg3kQFy9n2N1dfhGtVvOV/KaAGq0rDyCLqtr32MEoavQgD2bPIBMbFr/Hm9exf8MMNMC/ie2Q=="
+   }
+  }
+ }
 }
