@@ -1,8 +1,9 @@
 {
- "surum": "2.8",
+ "surum": "2.8.1",
  "not": [
   "İnternetten oynarken gecikme çok azaldı. İkiniz de güncelleyin.",
   "Yavaş internette oyun kendini ayarlıyor, görüntü birikip gecikmiyor.",
+  "İnternet oyunu için kısılan grafikler, oyun bitince geri geliyor.",
   "Dağda kayanın içine düşme düzeltildi.",
   "Dağda kamera artık kayanın içine girmiyor.",
   "Dağdayken adadaki görevlerin işaretleri çıkmıyor."
@@ -11,16 +12,16 @@
  "yama": {
   "2.7": {
    "mac": {
-    "u": "yama_2.8_mac.pck",
-    "boy": 523900,
-    "sha": "dbc49942f4117786dbdd1a059400cc2f30b4e5bfeea809878f627fc17f7fa2f1",
-    "imza": "nLKRud8IaJOL1wQHvCrPs+BXrk7ZhqzYl0k8V2dI2KLKd18yj7pjJTo84ZvbiFBxKnfxktnH8dfPlN1rsKgbkjUxWe0psHs1cq+GTzwvHvMvzduREeAuvgCSaokBxcV//RweS06rvZfBnAKn4sJj3AHc1ODx5z65uQS5GebbowahV1U1iEVhwzRaezi33FqLWDg1/q8oY0vx4c94+e4DN8lmGLxvLwp9l3tsvRNYxI0kWVdlhimFu+muZJ3g9iPZh0hXUmWWdFtsoxHMyRcxLjZ8Z//Uy666/dCyDkDcAuUc9iY1XYX+UHtXjHdb+pUtG4t7axP0QCpBupI7HHwWow=="
+    "u": "yama_2.8.1_mac.pck",
+    "boy": 524828,
+    "sha": "7a91756f4b284739798ed7f07d3f5799835f738b8e65bafc7ccfb2704b4f8a8d",
+    "imza": "vlkgljVzgACHhBIiuBB7fa6s0vx/Qe8v5a/sB9nZhAv6/fTTp4dwAFO+F+rpLbYfw0AmAle72qMqXmrHvIRiDAPK1fkFmEtA8V+3WlgbK8BZaWgGxscWOpohz8rkxUDmSqKIeclnmRhU65yFnC89Kzy9KKL3VjFujNkxfSA6pjI6LaYXU44iF4xUa536U7qaq1n22xAAeM8acDAgqXVaEBGuwAH3vpy1b9aYaYgwY3x7mcJ7xOF7Lfw22eTCewS1QSvj+FRYkfORq0DPpzSYMDb3wCUwhM/O4MdcZTLu2VmK5yeZdjAIjpOrow4IAGXTnaBY9mJk66rJRuM+DqELeg=="
    },
    "win": {
-    "u": "yama_2.8_win.pck",
-    "boy": 523900,
-    "sha": "dbc49942f4117786dbdd1a059400cc2f30b4e5bfeea809878f627fc17f7fa2f1",
-    "imza": "RxszPExD61MHbsKxvIkeXCAIpkTp1J+ejNLLRGx9DdKW5J0USZEL1OuTnOJ3zJipFpY29PwCPZILQ1gJBitnqe91M1J+19+/aWB3bxFAxG2fmLWMzDYU2b+YevNTKaXcfeR0pwaHcPJBWjgiFKVQWRE+Z0qRAXfy0GDk81fqmHOcCv+O8ILeLwvjvVBkTcDWblMy7zE/AJaSAx1RPl4GzhRlGfGZB7VFAOljpyNsnjDqGHQ7JfVpNJlF3kOT2bOlPAa3x+i5gbP7QZg3kQFy9n2N1dfhGtVvOV/KaAGq0rDyCLqtr32MEoavQgD2bPIBMbFr/Hm9exf8MMNMC/ie2Q=="
+    "u": "yama_2.8.1_win.pck",
+    "boy": 524828,
+    "sha": "7a91756f4b284739798ed7f07d3f5799835f738b8e65bafc7ccfb2704b4f8a8d",
+    "imza": "XCM5HryfL95jsPwhEYKxhtAVKuQ5751hWO4JdKD+GAHxZ8JWfTf/8FJLXE5TKwdPc361q82iR9k8i/7ZbsjGFFrq92O7nO1SE+HwJhddIGz3hTFooZFrJAg5+jFs4f6I+u3Hllkn3GmSbIGdjaQBRtAsUQ1LPxqV2FPnklloJAK/WRlEVPMExPyveeDQuCx5WuOKo4DeCe1gF6ov1C5K+7yZ1qR65G/uAPsF7Bh4ZIuXrHLDBqqB4DiVXABjWY9hgXEnvOSyrfapjfhkjONsvXorHRfXy6hIR8C1KeXc0LpAhp6+iCVdX5VV8rO0SDAHG/Qu/odAIzIKJaevGYbZIQ=="
    }
   }
  }
